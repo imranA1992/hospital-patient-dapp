@@ -1,0 +1,18 @@
+{
+  "name": "hospital-patient-dapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js"
+  },
+  "keywords": ["solidity", "ethereum", "hospital", "patient", "blockchain"],
+  "author": "",
+  "license": "ISC",
+  "description": "Ethereum smart contract for hospital patient information management",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.22.0"
+  }
+}
