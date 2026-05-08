@@ -5,14 +5,23 @@
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
-    "deploy:local": "hardhat run scripts/deploy.js"
+    "deploy:local": "hardhat run scripts/deploy.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "verify:sepolia": "hardhat verify --network sepolia"
   },
-  "keywords": ["solidity", "ethereum", "hospital", "patient", "blockchain"],
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "hospital",
+    "patient",
+    "blockchain"
+  ],
   "author": "",
   "license": "ISC",
   "description": "Ethereum smart contract for hospital patient information management",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "dotenv": "^17.4.2",
     "hardhat": "^2.22.0"
   }
 }
